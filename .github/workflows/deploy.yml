@@ -21,8 +21,8 @@ jobs:
     - name: Check if script exists
       run: |
         if [ -f "scripts/api_weather_pipeline.py" ]; then
-          echo "✅ File exists"
+          echo "File exists"
         else
-          echo "❌ File not found: scripts/api_weather_pipeline.py"
+          echo "File not found: scripts/api_weather_pipeline.py"
           exit 1
         fi
